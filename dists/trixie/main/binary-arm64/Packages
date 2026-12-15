@@ -1,0 +1,37 @@
+Package: klinux-archive-keyring
+Architecture: all
+Version: 1.1.0+202612150400
+Priority: optional
+Section: misc
+Maintainer: KLinux <noreply@klinux.store>
+Filename: pool/main/k/klinux-archive-keyring_1.1.0+202612150400_all.deb
+Size: 12800
+MD5sum: 09241592e709acd65ed6c863454b8358
+SHA1: abd5bf2d1d7ec3138afb3e4d95d1a1a720d1d811
+SHA256: d5984b33673d0914ee099c3c8c519e96e84ab5c24f1f1d8d7b688bf574124bc5
+SHA512: b30f7276d0135c1cb8df8129f3a52d350fd352bacb5e5dc050becb9b2478909c5b9ea5b2c19983c281953d279f7e424845f21791c7ed01962c274ceb3ddee3ef
+Homepage: https://klinux.store
+Description: KLinux 저장소 서명 공개 키와 APT 주소
+ apt 가 KLinux 저장소(https://leeyonghe.github.io/klinux-apt)의 패키지를 믿고 설치하도록 서명 공개 키와 주소를 넣는다.
+
+Package: klinux-tools
+Architecture: all
+Version: 1.1.0+202612150400
+Priority: optional
+Section: admin
+Maintainer: KLinux <noreply@klinux.store>
+Depends: bash, python3, curl
+Recommends: klinux-archive-keyring
+Suggests: borgmatic, snapper, firewalld, openscap-scanner, ansible-core, espeak-ng
+Filename: pool/main/k/klinux-tools_1.1.0+202612150400_all.deb
+Size: 76412
+MD5sum: 726ff0d83109359f3f2ae6580cd91d7a
+SHA1: 47d547ae474bd90db2ad6bda14a4a237cb433822
+SHA256: 61b1a84cb2a29e783059a6d3ef0d5d06b1fbcef392bdac991eda3841614098f8
+SHA512: 8db1fbb9ce2881c845c0a0493870b8bc169d8940763fac4351b26747b07fc536fc89263f2ddd593f1cb3f581e747353710c4a7a66d502a8ee62b37a0c5e581cc
+Homepage: https://klinux.store
+Description: KLinux 관리 도구와 AI 비서 케이
+ klinux-server(서버 기능), klinux-zerotrust, klinux-crypto-policy, klinux-snapshot,
+ klinux-setup, klinux-backup, klinux-power, klinux-store, klinux-selftest, kei(케이),
+ klinux-ai(AI·음성 엔진 관리), Ansible 역할 14개와 KLinux 기본 시스템 설정.
+
