@@ -1,34 +1,34 @@
 Package: klinux-archive-keyring
 Architecture: all
-Version: 1.1.0+202612152249
+Version: 1.1.0+202612161028
 Priority: optional
 Section: misc
 Maintainer: KLinux <noreply@klinux.store>
-Filename: pool/main/k/klinux-archive-keyring_1.1.0+202612152249_all.deb
-Size: 12804
-MD5sum: 90231f1b1149ec95090bf6f13c35d416
-SHA1: 3d2094a46145a887cc39fafbb09a35273f7143e8
-SHA256: 00a77ecf3761d7f2766ad6c4cf78fc18e08293e6ca0ce90bffa160f803fb72d8
-SHA512: 10581ac1e21e8047dcfb156bb9533f4c890867eb9507a5f7f96f7396f3bc49a7e873165dc0631a0ce107dadf505537d539c728c79781a0979966b6339bbb330a
+Filename: pool/main/k/klinux-archive-keyring_1.1.0+202612161028_all.deb
+Size: 12796
+MD5sum: ae3c75c25e0c964ed606315d18ea1c62
+SHA1: 40f963112777cd7437459b8b291041a49ec2806b
+SHA256: 313e4fd23570bd565d5c12d6a4d01d824f8dbe17d99624a0ae4dc3f3a36ce9d3
+SHA512: 922a12f3fd725b5328af7caec87502d2fdc29c37c59a6be0cae30dc592b6be48088acc88eba8efba6b80e31af1ca33b61cc13b38a71084c232b74b9d610fb4fe
 Homepage: https://klinux.store
 Description: KLinux 저장소 서명 공개 키와 APT 주소
  apt 가 KLinux 저장소(https://leeyonghe.github.io/klinux-apt)의 패키지를 믿고 설치하도록 서명 공개 키와 주소를 넣는다.
 
 Package: klinux-tools
 Architecture: all
-Version: 1.1.0+202612152249
+Version: 1.1.0+202612161028
 Priority: optional
 Section: admin
 Maintainer: KLinux <noreply@klinux.store>
 Depends: bash, python3, curl
 Recommends: klinux-archive-keyring
 Suggests: borgmatic, snapper, firewalld, openscap-scanner, ansible-core, espeak-ng
-Filename: pool/main/k/klinux-tools_1.1.0+202612152249_all.deb
-Size: 81764
-MD5sum: c874b4f6bfa7ef1f4c4867cf1420ebac
-SHA1: d69dc4f5d737671e5d536d0ba00a8b2aa310df00
-SHA256: b8cfb8b380c9adb9e7782f82d5ef626fe812a07ca6c159108abaed4d32c9998e
-SHA512: 1443285be36d538f8849ef7a1fe17b978e01b3e113236b1ccaf0ea0f22f1facc81a6da66e15d49d57abee6adbe828742b660125a2ced998fdf5c6024cefbd0c7
+Filename: pool/main/k/klinux-tools_1.1.0+202612161028_all.deb
+Size: 87592
+MD5sum: a1c18ffcd7c264acfb7d0ec088f9c3ae
+SHA1: 09a0931a169e9782b0227dde244fb14ef0cf8c14
+SHA256: de59faa76a197dc6d03f1c191f03999c19db7b83dc9ce766fef09bb32ccdb3f9
+SHA512: 92fb9f10e12e09dcd273452de0e598e72f06f4e72dbafd8fdda3a2110821230f578ad08d9abde52eb4f660a6b1993369d23bbae75a887f72d973d0e8baacbbeb
 Homepage: https://klinux.store
 Description: KLinux 관리 도구와 AI 비서 케이
  klinux-server(서버 기능), klinux-zerotrust, klinux-crypto-policy, klinux-snapshot,

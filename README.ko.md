@@ -15,6 +15,6 @@ sudo apt install /tmp/klinux-archive-keyring.deb     # 서명 공개 키 + 저�
 sudo apt update && sudo apt install klinux-tools
 ```
 
-- 패키지: klinux-tools, klinux-archive-keyring (버전 1.1.0+202612152249)
+- 패키지: klinux-tools, klinux-archive-keyring (버전 1.1.0+202612161028)
 - 서명 키 지문: `001251C3A176FBF63065012DD4FB417BFE03EE51`
 - 라이선스: GPL-3.0-or-later (https://github.com/leeyonghe/klinux)
