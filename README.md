@@ -15,6 +15,6 @@ sudo apt install /tmp/klinux-archive-keyring.deb     # signing public key + repo
 sudo apt update && sudo apt install klinux-tools
 ```
 
-- Packages: klinux-tools, klinux-archive-keyring (version 1.1.0+202612161028)
+- Packages: klinux-tools, klinux-archive-keyring (version 1.1.0+202612180729)
 - Signing key fingerprint: `001251C3A176FBF63065012DD4FB417BFE03EE51`
 - License: GPL-3.0-or-later (https://github.com/leeyonghe/klinux)
